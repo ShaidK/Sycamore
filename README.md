@@ -8,8 +8,17 @@ Following is the structure of the Sycamore Project:
 ├── LICENSE
 ├── README.md
 │
+├── pyproject.toml
+│
 ├── .gitattributes
-└── .gitignore
+├── .gitignore
+│
+├── src
+│   └── sycamore
+│       └── __init__.py
+│
+└── tests
+    └── __init__.py
 ```
 
 **LICENSE**
