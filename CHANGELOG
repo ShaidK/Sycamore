@@ -1,0 +1,17 @@
+commit ccebd5a6db3c1438e19c1934a43c1c57d646cce0
+Author: ShaidK <shaidk@outlook.com>
+Date:   Sat Dec 26 12:49:16 2026 +0000
+
+    V0.0.0
+    
+    Initial Commit - Initialising the Project Files
+    
+    - Commiting the Project Files: 'README.md', 'LICENSE' & 'CHANGELOG'
+    - Commiting the Repository Files: '.gitignore' & '.gitattributes'
+
+ .gitattributes | 51 +++++++++++++++++++++++++++++++++++++++++++++++
+ .gitignore     | 62 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ CHANGELOG      |  0
+ LICENSE        | 22 +++++++++++++++++++++
+ README.md      | 40 +++++++++++++++++++++++++++++++++++++
+ 5 files changed, 175 insertions(+)
