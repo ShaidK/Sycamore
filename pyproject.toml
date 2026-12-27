@@ -28,7 +28,7 @@
 
 [project]
 name = "sycamore"
-version = "0.1.0"
+version = "0.2.0"
 description = "Maintain the Semantic Version Branch Strategies"
 authors = [
     { name = "Shaid Khan" }
@@ -48,18 +48,35 @@ classifiers = [
   "Topic :: Software Development :: Build Tools"
 ]
 dependencies = [
+    "semver (>=3.2.2,<4.0.0)"
 ]
 
 [project.urls]
 issues = "https://github.com/shaidk/sycamore/issues"
 repository = "https://github.com/shaidk/sycamore"
 
+[build-system]
+requires = [ "poetry-core>=2.0.0,<3.0.0" ]
+build-backend = "poetry.core.masonry.api"
+
 [tool.poetry]
 packages = [
   { include = "sycamore", from = "src" }
 ]
 
-[build-system]
-requires = [ "poetry-core>=2.0.0,<3.0.0" ]
-build-backend = "poetry.core.masonry.api"
+[tool.pytest.ini_options]
+markers = [
+  "failure",
+  "success"
+]
+testpaths = [
+  "tests"
+]
+
+[dependency-groups]
+test = [
+    "pytest (>=9.2.0,<10.0.0)"
+]
+
+
 

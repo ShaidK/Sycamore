@@ -1,3 +1,5 @@
+![License](https://img.shields.io/github/license/shaidk/sycamore?style=flat-square&labelColor=2980B9&color=46535E)
+
 **PROJECT STRUCTURE**
 
 Following is the structure of the Sycamore Project:
@@ -9,15 +11,18 @@ Following is the structure of the Sycamore Project:
 ├── README.md
 │
 ├── pyproject.toml
+├── poetry.lock
 │
 ├── .gitattributes
 ├── .gitignore
 │
 ├── src
 │   └── sycamore
+│       ├── version.py
 │       └── __init__.py
 │
 └── tests
+    ├── test_version.py
     └── __init__.py
 ```
 
