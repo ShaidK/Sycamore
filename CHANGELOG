@@ -1,3 +1,42 @@
+commit ea84f63a7039bccdc88fe32aee8dcd85ccf87233
+Author: ShaidK <shaidk@outlook.com>
+Date:   Sun Dec 27 18:49:58 2026 +0000
+
+    V0.2.0
+    
+    Update Commit - Committing the Semantic Version Validation class
+    
+    - Committing the class: 'SemanticVersion' to validate inputted strings
+    - Integrated initial testing using the Module: 'pytest'
+
+ CHANGELOG                |  18 ++++++++
+ README.md                |   5 +++
+ poetry.lock              | 107 +++++++++++++++++++++++++++++++++++++++++++++++
+ pyproject.toml           |  25 +++++++++--
+ src/sycamore/__init__.py |  27 ++++++++++++
+ src/sycamore/version.py  |  50 ++++++++++++++++++++++
+ tests/__init__.py        |  27 ++++++++++++
+ tests/test_version.py    |  51 ++++++++++++++++++++++
+ 8 files changed, 306 insertions(+), 4 deletions(-)
+
+commit 37bfa96f055485462ee4b96cd0a6ca771b501573
+Author: Shaid Khan <100602151+ShaidK@users.noreply.github.com>
+Date:   Sat Dec 26 19:30:39 2026 +0000
+
+    V0.1.0
+    
+    Update Commit - Committing require Python Dependency Management
+    
+    - Committing the Python Dependency Management File: 'pyproject.toml'
+    - Committing additional Project Initial Files
+
+ CHANGELOG                | 17 +++++++++++++
+ README.md                | 11 +++++++-
+ pyproject.toml           | 65 ++++++++++++++++++++++++++++++++++++++++++++++++
+ src/sycamore/__init__.py |  0
+ tests/__init__.py        |  0
+ 5 files changed, 92 insertions(+), 1 deletion(-)
+
 commit ccebd5a6db3c1438e19c1934a43c1c57d646cce0
 Author: ShaidK <shaidk@outlook.com>
 Date:   Sat Dec 26 12:49:16 2026 +0000
