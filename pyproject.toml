@@ -28,7 +28,7 @@
 
 [project]
 name = "sycamore"
-version = "0.2.0"
+version = "0.3.0"
 description = "Maintain the Semantic Version Branch Strategies"
 authors = [
     { name = "Shaid Khan" }
@@ -48,7 +48,7 @@ classifiers = [
   "Topic :: Software Development :: Build Tools"
 ]
 dependencies = [
-    "semver (>=3.2.2,<4.0.0)"
+    "semver (>=3.2.2,<4.0.0)",
 ]
 
 [project.urls]
@@ -75,8 +75,7 @@ testpaths = [
 
 [dependency-groups]
 test = [
-    "pytest (>=9.2.0,<10.0.0)"
+    "pytest (>=9.2.0,<10.0.0)",
+    "pytest-cov (>=7.1.0,<8.0.0)"
 ]
-
-
 

@@ -1,4 +1,5 @@
-![License](https://img.shields.io/github/license/shaidk/sycamore?style=flat-square&labelColor=2980B9&color=46535E)
+![License](https://img.shields.io/github/license/ShaidK/Sycamore?style=flat-square&labelColor=2980B9&color=46535E)
+![Python Version from PEP 621 TOML](https://img.shields.io/python/required-version-toml?tomlFilePath=https%3A%2F%2Fraw.githubusercontent.com%2FShaidK%2FSycamore%2Frefs%2Fheads%2Fbuild%2Fpyproject.toml)
 
 **PROJECT STRUCTURE**
 
@@ -24,6 +25,28 @@ Following is the structure of the Sycamore Project:
 └── tests
     ├── test_version.py
     └── __init__.py
+```
+
+**TESTING**
+
+The Project uses a Test-Driven Development approach in order to drive
+the development of the Project.
+
+In order to execute the Testing you can execute the following Command:
+
+> _Note: Python Test Markers have been configured within this Project_
+> - _`success`: Executes Successful Tests_
+> - _`failure`: Executes Failure Tests_ 
+
+```bash
+poetry run pytest -v -m <success|failure>
+```
+
+Additional Test Coverage has been integrated as well which can be executed
+using the following Command:
+
+```bash
+poetry run pytest --cov=sycamore
 ```
 
 **LICENSE**

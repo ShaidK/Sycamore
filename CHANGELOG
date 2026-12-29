@@ -1,6 +1,23 @@
-commit ea84f63a7039bccdc88fe32aee8dcd85ccf87233
+commit 8f26026e82e0641c6994e9450e905831e50f0468
 Author: ShaidK <shaidk@outlook.com>
-Date:   Sun Dec 27 18:49:58 2026 +0000
+Date:   Tue Dec 29 20:17:36 2026 +0000
+
+    V0.3.0
+    
+    Update Commit - Integrating additional Test Condition & Coverage
+    
+    - Integrated additional Test Conditions for Class: 'SemanticVersion'
+    - Integrated Test Coverage Module: 'pytest-cov'
+
+ README.md             |  25 ++++++-
+ poetry.lock           | 151 +++++++++++++++++++++++++++++++++++++++++-
+ pyproject.toml        |   9 ++-
+ tests/test_version.py | 179 ++++++++++++++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 357 insertions(+), 7 deletions(-)
+
+commit 20b2074d23c36e344a95795994d2f53e1d6f6eba
+Author: Shaid Khan <100602151+ShaidK@users.noreply.github.com>
+Date:   Sun Dec 27 19:05:29 2026 +0000
 
     V0.2.0
     
@@ -9,7 +26,7 @@ Date:   Sun Dec 27 18:49:58 2026 +0000
     - Committing the class: 'SemanticVersion' to validate inputted strings
     - Integrated initial testing using the Module: 'pytest'
 
- CHANGELOG                |  18 ++++++++
+ CHANGELOG                |  39 +++++++++++++++++
  README.md                |   5 +++
  poetry.lock              | 107 +++++++++++++++++++++++++++++++++++++++++++++++
  pyproject.toml           |  25 +++++++++--
@@ -17,7 +34,7 @@ Date:   Sun Dec 27 18:49:58 2026 +0000
  src/sycamore/version.py  |  50 ++++++++++++++++++++++
  tests/__init__.py        |  27 ++++++++++++
  tests/test_version.py    |  51 ++++++++++++++++++++++
- 8 files changed, 306 insertions(+), 4 deletions(-)
+ 8 files changed, 327 insertions(+), 4 deletions(-)
 
 commit 37bfa96f055485462ee4b96cd0a6ca771b501573
 Author: Shaid Khan <100602151+ShaidK@users.noreply.github.com>
